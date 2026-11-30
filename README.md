@@ -1,4 +1,4 @@
-# Link: https://spam-guard-email-and-sms-spam-class-zeta.vercel.app/
+# Link: https://spam-guardx.vercel.app
 
 # Email & SMS Spam Classification Platform (SpamGuard)
 
